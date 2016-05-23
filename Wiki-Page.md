@@ -13,16 +13,16 @@ And add a user to a group Bumblebee:
 
 `sudo gpasswd -a USER bumblebee`
 
-2.Installing Nvidia driver,bbswitch,primus and mesa-demos:
+2. Installing Nvidia driver,bbswitch,primus and mesa-demos:
 
 `sudo pacman -S nvidia nvidia-utils bbswitch primus mesa-demos`
 
 
-3.Also enable bumblebeed.service and reboot your system:
+3. Also enable bumblebeed.service and reboot your system:
 
 `sudo systemctl enable bumblebeed.service && sudo reboot`
 
-4.Latest actions:
+4. Latest actions:
 
 `sudo mkinitcpio -p linux && sudo grub-mkconfig -o /boot/grub/grub.cfg`
 
