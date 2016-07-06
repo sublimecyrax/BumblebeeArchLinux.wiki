@@ -1,6 +1,6 @@
 ##Complete installation manual with description
 ###Installing Bumblebee with Intel/NVIDIA for laptops on Arch Linux
-For more info check [Bumblebee-ArchWiki](https://wiki.archlinux.org/index.php/Bumblebee)
+For more info see [Bumblebee-ArchWiki](https://wiki.archlinux.org/index.php/Bumblebee)
 
 Prepare for installing (if you have not done it) :
 >***Installing Intel driver video:***
