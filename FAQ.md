@@ -6,7 +6,7 @@ Prepare for installing (if you have not done it) :
 >***Installing Intel driver video:***
 
 `sudo pacman -S mesa xf86-video-intel xf86-input-mouse xf86-input-synaptics xf86-input-keyboard`
-###Now work
+###Now work:
 >***Installing Nvidia driver:***
 
 `sudo pacman -S nvidia nvidia-utils bbswitch primus mesa-demos mesa-libgl && sudo reboot`
